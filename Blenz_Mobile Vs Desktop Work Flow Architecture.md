@@ -276,3 +276,21 @@ Unchanged: responsive CSS/layout logic remains inside the destination pages.
 
 ## 6. Summary
 Route organization is now product-tree based, but user-facing behavior remains shared across mobile and desktop. Legacy root URLs still resolve correctly through redirects, and Oscar legal pages now live alongside the Oscar product page.
+
+## 2026-11-28 - # Mobile vs Desktop: Workflow Architecture
+
+## 1. Current State
+### 1.1 Route Structure
+- Single public product: LOaaS (`logistics/solutions.html`)
+- `index.html` landing is LOaaS-only; no Oscar in nav/footer/contact
+### 1.3 What Is Shared
+- Nav shell, theme toggle, contact form, footer pattern (mobile + desktop)
+### 1.4 What Is Duplicated / Divergent
+- None for product selection; contact form uses hidden `service=logistics` only
+
+## 5. Route Mapping (Unified)
+- `oscar.html`, `AI-SaaS/oscar.html` → `logistics/solutions.html` (noindex redirect)
+- `privacy.html`, `terms.html`, `AI-SaaS/privacy.html`, `AI-SaaS/terms.html` → `logistics/privacy.html` / `logistics/terms.html`
+
+## 6. Summary
+Public site presents LOaaS only on all viewports; legacy Oscar URLs redirect without exposing Oscar copy.

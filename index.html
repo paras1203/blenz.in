@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blenz — LOaaS & AI Tools for Business Professionals</title>
-  <meta name="description" content="Blenz offers LOaaS — Logistics Office as a Service — for businesses entering India, and Oscar, an AI-powered contact management app for professionals." />
+  <title>Blenz — LOaaS | Logistics Office as a Service</title>
+  <meta name="description" content="Blenz LOaaS is a plug-and-play logistics and market entry model for global companies entering India — without a local entity or infrastructure overhead." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=20260226" />
+  <link rel="stylesheet" href="style.css?v=20260323" />
   <script>
     (function () {
       try {
@@ -31,19 +31,7 @@
   <nav class="nav container">
     <a href="index.html" class="nav-logo">Blenz<span class="logo-dot">.</span></a>
     <ul class="nav-links">
-      <li class="has-dropdown">
-        <button class="nav-btn">Solutions <span class="nav-chevron">▾</span></button>
-        <div class="dropdown">
-          <a href="AI-SaaS/oscar.html" class="dropdown-item">
-            <span class="ditem-name">Oscar App</span>
-            <span class="badge-beta">Beta</span>
-          </a>
-          <div class="dropdown-divider"></div>
-          <a href="logistics/solutions.html" class="dropdown-item">
-            <span class="ditem-name">LOaaS</span>
-          </a>
-        </div>
-      </li>
+      <li><a href="logistics/solutions.html">LOaaS</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
       <li>
@@ -53,13 +41,12 @@
         </button>
       </li>
     </ul>
-    <a href="#contact" class="btn btn-outline-sm nav-cta">Book a Call</a>
+    <a href="#contact" class="btn btn-gold nav-cta" data-service="logistics">Book a Consultation</a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
   </nav>
   <div class="nav-mobile" id="nav-mobile">
-    <a href="AI-SaaS/oscar.html">Oscar App <span class="badge-beta">Beta</span></a>
     <a href="logistics/solutions.html">LOaaS</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
@@ -67,7 +54,7 @@
       <span class="theme-toggle__icon" data-theme-icon aria-hidden="true">☾</span>
       <span class="theme-toggle__label" data-theme-label>Dark</span>
     </button>
-    <a href="#contact" class="btn btn-outline-sm">Book a Call</a>
+    <a href="#contact" class="btn btn-gold" data-service="logistics">Book a Consultation</a>
   </div>
 </header>
 
@@ -76,53 +63,40 @@
   <div class="hero-grid"></div>
   <div class="container hero-inner" data-animate>
     <div class="hero-badge-row">
-      <span class="badge badge-violet">Oscar App — AI Contact Management <span class="badge-beta" style="margin-left:4px">Beta</span></span>
       <span class="badge badge-gold">LOaaS — Logistics Office as a Service</span>
     </div>
     <h1 class="hero-title">
-      Intelligent systems<br />for <em>trade &amp; business.</em>
+      Enter India with<br /><em>operational clarity.</em>
     </h1>
     <p class="hero-sub">
-      Blenz operates two distinct solutions — LOaaS, a plug-and-play logistics and market entry model for global businesses entering India, and Oscar, an AI-powered contact management app for business professionals.
+      Blenz provides a plug-and-play logistics and market entry model for global businesses entering India — without setting up a legal entity, hiring a local team, or building infrastructure. We act as your on-ground operational arm.
     </p>
     <div class="hero-ctas">
-      <a href="AI-SaaS/oscar.html" class="btn btn-violet">Explore Oscar →</a>
-      <a href="logistics/solutions.html" class="btn btn-outline">Explore LOaaS →</a>
+      <a href="logistics/solutions.html" class="btn btn-gold">Explore LOaaS →</a>
+      <a href="#contact" class="btn btn-outline" data-service="logistics">Book a Consultation</a>
     </div>
   </div>
 </section>
 
-<!-- PRODUCTS -->
+<!-- SOLUTION -->
 <section class="section section--dark" id="products">
   <div class="container">
-    <p class="section-label" data-animate>Our Solutions</p>
-    <h2 class="section-title" data-animate>Two solutions.<br />One company.</h2>
-    <div class="products-grid">
+    <p class="section-label" data-animate>Our Solution</p>
+    <h2 class="section-title" data-animate>LOaaS — built for<br />cross-border trade.</h2>
+    <div class="products-grid products-grid--single">
 
-      <div class="prod-card prod-card--primary" data-animate>
-        <p class="prod-card__label">Product — AI &amp; Productivity</p>
-        <h3>Oscar <span class="badge-beta" style="vertical-align:middle;margin-left:6px">Beta</span></h3>
-        <p>An AI-powered contact management app for professionals who need to capture, organise, and act on their network. Scan business cards, enhance contacts with AI, and stay on top of your professional relationships — from your pocket.</p>
-        <div class="prod-card__tags">
-          <span class="prod-tag">Business Card Scanner</span>
-          <span class="prod-tag">AI Contact Enrichment</span>
-          <span class="prod-tag">Relationship Management</span>
-          <span class="prod-tag">Android</span>
-        </div>
-        <a href="AI-SaaS/oscar.html" class="prod-card__link">Explore Oscar →</a>
-      </div>
-
-      <div class="prod-card prod-card--secondary" data-animate>
+      <div class="prod-card prod-card--secondary prod-card--full" data-animate>
         <p class="prod-card__label">Service — Trade &amp; Cross-border</p>
         <h3>LOaaS — Logistics Office<br />as a Service</h3>
-        <p>A plug-and-play market entry and logistics model for global companies entering India — without setting up a legal entity or building infrastructure. We act as your on-ground operational arm.</p>
+        <p>A managed operational infrastructure model for market entry, warehousing, 3PL execution, and EXIM compliance — so you can sell and operate in India while we handle the complexity on the ground.</p>
         <div class="prod-card__tags">
           <span class="prod-tag">Market Entry</span>
           <span class="prod-tag">3PL Execution</span>
           <span class="prod-tag">EXIM Compliance</span>
           <span class="prod-tag">Warehousing</span>
+          <span class="prod-tag">Import Licensing</span>
         </div>
-        <a href="logistics/solutions.html" class="prod-card__link">Explore LOaaS →</a>
+        <a href="logistics/solutions.html" class="prod-card__link">See how LOaaS works →</a>
       </div>
 
     </div>
@@ -135,17 +109,17 @@
     <p class="section-label" data-animate>About Blenz</p>
     <div class="about-grid">
       <div data-animate>
-        <h2 class="section-title">A focused company.<br />Two deep capabilities.</h2>
-        <p class="body-text">Blenz is an India-based company built around two core beliefs: that cross-border trade should be accessible and operationally sound for businesses of all sizes, and that professionals deserve better tools to manage their most valuable asset — their relationships.</p>
-        <p class="body-text">We don't try to do everything. We go deep in areas where operational expertise and intelligent technology can create real, measurable impact for our clients.</p>
+        <h2 class="section-title">A focused partner for<br />India market entry.</h2>
+        <p class="body-text">Blenz is an India-based company built on a simple belief: cross-border trade should be accessible and operationally sound for businesses of all sizes — without the cost and delay of standing up a full local operation on day one.</p>
+        <p class="body-text">Through LOaaS, we combine regulatory know-how, logistics execution, and commercial discipline so global suppliers and exporters can move from intent to revenue in India with structure and accountability.</p>
         <div class="about-stats">
           <div class="stat-card">
             <div class="stat-val">LOaaS</div>
-            <div class="stat-label">Trade &amp; Cross-border</div>
+            <div class="stat-label">Managed operations</div>
           </div>
           <div class="stat-card">
-            <div class="stat-val">AI</div>
-            <div class="stat-label">Contact &amp; Productivity</div>
+            <div class="stat-val">3PL</div>
+            <div class="stat-label">Execution &amp; fulfilment</div>
           </div>
           <div class="stat-card">
             <div class="stat-val">India</div>
@@ -153,7 +127,7 @@
           </div>
           <div class="stat-card">
             <div class="stat-val">Global</div>
-            <div class="stat-label">Reach &amp; Partnerships</div>
+            <div class="stat-label">Client partnerships</div>
           </div>
         </div>
       </div>
@@ -161,15 +135,15 @@
         <div class="about-point">
           <div class="about-point-num">01</div>
           <div>
-            <h4>LOaaS — market entry without the overhead</h4>
-            <p>We enable global businesses to enter and operate in India without a legal entity, local team, or infrastructure investment — through a fully managed, plug-and-play operational model.</p>
+            <h4>Market entry without the overhead</h4>
+            <p>Operate commercially in India without incorporating, building a warehouse, or hiring a local leadership team — through a fully managed plug-and-play model.</p>
           </div>
         </div>
         <div class="about-point">
           <div class="about-point-num">02</div>
           <div>
-            <h4>AI tools for real workflows</h4>
-            <p>Oscar is built for professionals who actually go to meetings, collect cards, and need to follow up. AI should reduce friction — not add it.</p>
+            <h4>Regulatory and logistics in one thread</h4>
+            <p>Import licensing, compliance pathways, warehousing, and last-mile execution are coordinated under one operational relationship — not scattered across vendors.</p>
           </div>
         </div>
         <div class="about-point">
@@ -197,8 +171,8 @@
     <div class="contact-inner">
       <div data-animate>
         <p class="eyebrow">Get in Touch</p>
-        <h2 class="section-title">Let's talk<br />about your business.</h2>
-        <p class="body-text">Whether you're looking to enter the Indian market, explore LOaaS for your business, or want to see what Oscar can do for your team — we'd welcome a conversation.</p>
+        <h2 class="section-title">Let's map your<br />India strategy.</h2>
+        <p class="body-text">Whether you're evaluating market entry, need a logistics partner on the ground, or want to understand how LOaaS fits your trade model — we'd welcome a conversation.</p>
         <div class="contact-note">
           <span class="note-icon">⬖</span>
           <p>Most conversations start with a 30-minute call. No decks, no hard sell — just an honest discussion about whether we can help.</p>
@@ -209,7 +183,7 @@
       </div>
       <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" data-animate>
         <input type="hidden" name="access_key" value="d7b3570d-6a88-4995-aeb2-5bd0e53aa7c1" />
-        <input type="hidden" name="subject" value="Blenz contact form" />
+        <input type="hidden" name="subject" value="Blenz LOaaS — contact form" />
         <input type="hidden" name="redirect" id="form-redirect" value="" />
         <div class="form-row">
           <div class="form-group">
@@ -225,15 +199,7 @@
           <label for="fcompany">Company / Organisation</label>
           <input type="text" id="fcompany" name="company" placeholder="Your company" />
         </div>
-        <div class="form-group">
-          <label>I'm interested in</label>
-          <div class="service-toggle">
-            <button type="button" class="svc-btn active" data-val="oscar">Oscar</button>
-            <button type="button" class="svc-btn" data-val="logistics">Logistics</button>
-            <button type="button" class="svc-btn" data-val="both">Both</button>
-          </div>
-          <input type="hidden" id="fservice" name="service" value="oscar" />
-        </div>
+        <input type="hidden" id="fservice" name="service" value="logistics" />
         <div class="form-group">
           <label for="fmsg">What's on your mind?</label>
           <textarea id="fmsg" name="message" rows="4" placeholder="Tell us about your situation or what you're looking for..."></textarea>
@@ -251,12 +217,11 @@
   <div class="container footer-inner">
     <div class="footer-brand">
       <a href="index.html" class="nav-logo">Blenz<span class="logo-dot">.</span></a>
-      <p>LOaaS &amp; AI tools for business professionals.</p>
+      <p>LOaaS — Logistics Office as a Service for global businesses entering India.</p>
     </div>
     <div class="footer-links">
       <div class="footer-col">
         <p class="footer-col-title">Solutions</p>
-        <a href="AI-SaaS/oscar.html">Oscar App</a>
         <a href="logistics/solutions.html">LOaaS</a>
       </div>
       <div class="footer-col">
@@ -266,8 +231,8 @@
       </div>
       <div class="footer-col">
         <p class="footer-col-title">Legal</p>
-        <a href="AI-SaaS/privacy.html">Privacy Policy</a>
-        <a href="AI-SaaS/terms.html">Terms &amp; Conditions</a>
+        <a href="logistics/privacy.html">Privacy Policy</a>
+        <a href="logistics/terms.html">Terms &amp; Conditions</a>
       </div>
     </div>
   </div>
@@ -277,6 +242,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=20260226"></script>
+<script src="script.js?v=20260323"></script>
 </body>
 </html>

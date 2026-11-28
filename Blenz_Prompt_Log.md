@@ -96,3 +96,8 @@
 > - privacy.html -> ./AI-SaaS/privacy.html
 > - terms.html -> ./AI-SaaS/terms.html
 > - logistics.html -> ./logistics/solutions.html"
+
+## 2026-11-28 - LOaaS-only public site
+**Category:** Feature Request
+**Instruction:**
+> "On blenz.in, need only loaas as product, so hide everything about oscar, modify the landing page and other copy accordingly. once done verify everything done, and conlcuse once verification is successful. visitors must see only loaas related info for now."
