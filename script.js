@@ -135,7 +135,7 @@ svcBtns.forEach(btn => {
 document.querySelectorAll('[data-service]').forEach(link => {
   link.addEventListener('click', () => {
     const val = link.dataset.service;
-    const mapped = val.startsWith('oscar') ? 'oscar' : val === 'logistics' ? 'logistics' : val;
+    const mapped = val === 'logistics' || val.startsWith('logistics') ? 'logistics' : val;
     svcBtns.forEach(b => b.classList.toggle('active', b.dataset.val === mapped));
     if (svcInput) svcInput.value = mapped;
   });
@@ -190,7 +190,7 @@ form?.addEventListener('submit', async (e) => {
       successMsg?.classList.remove('hidden');
       form.reset();
       svcBtns.forEach((b, i) => b.classList.toggle('active', i === 0));
-      if (svcInput) svcInput.value = svcBtns[0]?.dataset.val || 'oscar';
+      if (svcInput) svcInput.value = svcBtns[0]?.dataset.val || 'logistics';
     } else {
       submitBtn.textContent = originalText;
       submitBtn.disabled = false;

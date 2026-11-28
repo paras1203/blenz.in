@@ -452,6 +452,11 @@ html[data-theme="light"] .legal-contact-card {
   gap: 20px;
   margin-top: 56px;
 }
+.products-grid--single {
+  grid-template-columns: 1fr;
+  max-width: 720px;
+}
+.prod-card--full { grid-column: 1 / -1; }
 .prod-card {
   padding: 40px;
   border-radius: var(--radius-lg);

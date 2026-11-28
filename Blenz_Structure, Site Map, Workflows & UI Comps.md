@@ -237,3 +237,26 @@ Same route pathing and redirect behavior; responsive page flow unchanged after l
 - Root redirect pages: meta refresh + JS redirect + fallback link
 - `AI-SaaS/`: Oscar product and legal pages grouped in one source tree
 - `logistics/solutions.html`: logistics solutions destination page
+
+## 2026-11-28 - # Project Structure, Site Map, Workflows & UI Component Inventory
+
+## 1. Directory Structure (Source)
+- Public LOaaS tree: `logistics/solutions.html`, `logistics/privacy.html`, `logistics/terms.html`
+- `AI-SaaS/*` and root `oscar.html` are redirect-only (no public Oscar content)
+- Landing: `index.html` (LOaaS-only copy)
+
+## 2. Site Map (Pages & Linkage)
+- Home → LOaaS solutions + About + Contact
+- Legal → `logistics/privacy.html`, `logistics/terms.html`
+- Legacy Oscar URLs → redirect to LOaaS
+
+## 3. Workflows (Chronology)
+### Desktop / Mobile
+Visitor lands on `index.html` → Explore LOaaS or Book Consultation → `logistics/solutions.html` or `#contact` form (service=logistics)
+
+## 6. Coming Soon
+- Oscar product pages hidden from public navigation for now (redirects in place)
+
+## 7. Page/Screen-Wise Component List
+- `index.html`: single LOaaS product card, gold primary CTAs, no Solutions dropdown
+- Nav: direct LOaaS link (no Oscar in menu/footer)
