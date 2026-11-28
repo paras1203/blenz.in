@@ -1,0 +1,5 @@
+# LOaaS-only public site — legacy URL redirects
+Redirect 301 /oscar.html /logistics/solutions.html
+Redirect 301 /AI-SaaS/oscar.html /logistics/solutions.html
+Redirect 301 /AI-SaaS/privacy.html /logistics/privacy.html
+Redirect 301 /AI-SaaS/terms.html /logistics/terms.html

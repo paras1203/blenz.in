@@ -282,7 +282,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   transition: opacity 0.18s, transform 0.18s;
   z-index: 300;
 }
-.dropdown, .prod-card, .stat-card, .feat-card, .price-card, .contact-form, .cta-bar, .coming-soon-card, .legal-highlight, .legal-contact-card, .pricing-table th {
+.dropdown, .prod-card, .stat-card, .feat-card, .price-card, .contact-form, .cta-bar, .legal-highlight, .legal-contact-card, .pricing-table th {
   box-shadow: none;
 }
 html[data-theme="light"] .dropdown,
@@ -292,7 +292,6 @@ html[data-theme="light"] .feat-card,
 html[data-theme="light"] .price-card,
 html[data-theme="light"] .contact-form,
 html[data-theme="light"] .cta-bar,
-html[data-theme="light"] .coming-soon-card,
 html[data-theme="light"] .legal-highlight,
 html[data-theme="light"] .legal-contact-card {
   box-shadow: 0 10px 30px rgba(24, 28, 44, 0.05);
@@ -395,6 +394,22 @@ html[data-theme="light"] .legal-contact-card {
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 90% 70% at 50% 50%, black 30%, transparent 100%);
 }
+.hero-grid--gold {
+  background-image:
+    linear-gradient(rgba(200,168,78,0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200,168,78,0.045) 1px, transparent 1px);
+}
+.hero-title--gold em {
+  background: linear-gradient(118deg, var(--gold) 0%, #e8d5a3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.landing-lead {
+  max-width: 640px;
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
 .hero-inner {
   position: relative;
   z-index: 1;
@@ -455,6 +470,10 @@ html[data-theme="light"] .legal-contact-card {
 .products-grid--single {
   grid-template-columns: 1fr;
   max-width: 720px;
+}
+.products-grid--pillars {
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 40px;
 }
 .prod-card--full { grid-column: 1 / -1; }
 .prod-card {
@@ -772,34 +791,6 @@ html[data-theme="light"] .legal-contact-card {
 .pstep h4 { font-family: var(--font-head); font-size: 17px; font-weight: 600; margin-bottom: 6px; }
 .pstep p { font-size: 14px; color: var(--soft); line-height: 1.7; }
 
-/* ─── Oscar page styles ──────────────────────────────── */
-.oscar-mark-wrap { position: relative; display: inline-flex; }
-.oscar-mark {
-  width: 72px; height: 72px;
-  border-radius: 18px;
-  background: linear-gradient(135deg, #6d28d9, #4c1d95);
-  display: flex; align-items: center; justify-content: center;
-  font-family: var(--font-head); font-size: 34px; font-weight: 800; color: #fff;
-  box-shadow: 0 8px 32px var(--violet-glow);
-}
-.oscar-beta { position: absolute; top: -8px; right: -8px; }
-
-.oscar-header {
-  display: flex; gap: 28px; align-items: flex-start;
-  margin-bottom: 56px;
-}
-
-.coming-soon-card {
-  padding: 32px 36px;
-  border-radius: var(--radius-lg);
-  background: var(--surface-2);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--violet-light);
-  margin-top: 56px;
-}
-.coming-soon-card h4 { font-family: var(--font-head); font-size: 18px; font-weight: 700; margin-bottom: 10px; }
-.coming-soon-card p { font-size: 14px; color: var(--soft); line-height: 1.7; margin: 0; }
-
 /* ─── Legal page styles ──────────────────────────────── */
 .legal-wrap { max-width: 740px; margin-inline: auto; padding: 120px 24px 80px; }
 .legal-app-badge {
@@ -924,7 +915,7 @@ html[data-theme="light"] .tag--soft {
   .contact-inner { grid-template-columns: 1fr; gap: 48px; }
   .cta-bar { flex-direction: column; align-items: flex-start; }
   .pricing-grid { grid-template-columns: 1fr; max-width: 380px; }
-  .oscar-header { flex-direction: column; }
+  .products-grid--pillars { grid-template-columns: 1fr; }
 }
 @media (max-width: 768px) {
   .section { padding-block: 60px; }
