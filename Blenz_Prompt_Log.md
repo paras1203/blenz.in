@@ -101,3 +101,8 @@
 **Category:** Feature Request
 **Instruction:**
 > "On blenz.in, need only loaas as product, so hide everything about oscar, modify the landing page and other copy accordingly. once done verify everything done, and conlcuse once verification is successful. visitors must see only loaas related info for now."
+
+## 2026-11-28 - Landing copy audit + zero Oscar on site
+**Category:** Feature Request
+**Instruction:**
+> "landing page copy needs fixing, audit your work, fix what's don't done and then push to git, no oscar mention anywhere on site"
